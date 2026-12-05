@@ -647,34 +647,7 @@ dynamic power will be lower.
 
 ---
 
-## What to commit
 
-Vivado generates large folders that can be rebuilt from the sources and scripts. Keep these out of
-git:
-
-```gitignore
-# Vivado generated
-*.cache/
-*.gen/
-*.hw/
-*.ip_user_files/
-*.runs/
-*.sim/
-.Xil/
-NA/
-*.jou
-*.log
-*.str
-# keep the built bitstream elsewhere (release asset) or un-ignore these two:
-*.bit
-*.hwh
-```
-
-Commit: the `.tcl` scripts, `sobel_3.srcs/` (RTL, constraints, testbench and `sources_1/bd/sobel_bd/sobel_bd.bd`),
-`ip_repo/`, `pynq/`, `sobel_3.xpr`, the README and the design report. Attach `sobel.bit` and
-`sobel.hwh` to a GitHub release so users can run the board side without installing Vivado.
-
----
 
 ## Credits
 
