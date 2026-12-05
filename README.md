@@ -42,8 +42,7 @@ any browser on the LAN ◄── http://<board-ip>:8080 ◄── Python on the 
 13. [Verification status](#verification-status)
 14. [Troubleshooting](#troubleshooting)
 15. [Limitations and future work](#limitations-and-future-work)
-16. [What to commit](#what-to-commit)
-17. [Credits](#credits)
+16. [Credits](#credits)
 
 ---
 
